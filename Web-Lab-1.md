@@ -28,9 +28,17 @@ First web page is for registering the course this has 3 categories of selection
 * Here we have used dropdown list for this <li> tag is used in order to select your choice from given options.
 
 
+![](https://github.com/Sushmasri99/Web-Mobile/blob/master/Lab%20Assignment-1/Documentation/code%20pics/1.PNG?raw=true)
+
+
 
   The following is the code snippet for html code for course page after enrolling to the courses.
 * Course Registration page 
+
+![](https://github.com/Sushmasri99/Web-Mobile/blob/master/Lab%20Assignment-1/Documentation/code%20pics/2-1.PNG?raw=true)
+
+
+![](https://github.com/Sushmasri99/Web-Mobile/blob/master/Lab%20Assignment-1/Documentation/code%20pics/2.PNG?raw=true)
 
 
 The following is the code snippet for java script for registration page.
@@ -38,15 +46,24 @@ The following is the code snippet for java script for registration page.
 * Here, we have created a function coursesAvaliable to enlist the courses that we want to carry out.
 * After calling the function the code run and gives us the appropriate output
 
+![](https://github.com/Sushmasri99/Web-Mobile/blob/master/Lab%20Assignment-1/Documentation/code%20pics/course1.PNG?raw=true)
+
 
 This code snippet is for javascript for registring the courses 
 * Here, we have created a function name register.
 * on clicking on the register, you will be registered as new user.
 
 
+
+
+
+
+
 The following code snippet is for cascading style sheets 
 * This adds nice presentation for html web pages.
 * You can add different headers and different style sheets to the web pages.
+
+![](https://github.com/Sushmasri99/Web-Mobile/blob/master/Lab%20Assignment-1/Documentation/code%20pics/home.PNG?raw=true)
 
 ### **Output**
 Here is the web page which a new user can enroll for new courses avaliable.
