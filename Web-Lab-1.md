@@ -20,7 +20,7 @@ First web page is for registering the course this has 3 categories of selection
 * for which semester you want to enroll, for example spring fall summer semesters
 * and final module is to select career option, we have given here computers and law.
 
-### **Coding Activity **
+**### Coding Activity**
   The following is the code snippet for html code for registration page for enrolling to courses.
 * Html is used for designing the web pages and order the contents of web page
 * Here we have used <div> tag to divide the pages into different parts.
@@ -60,4 +60,10 @@ After the successful registration, we are redirected to the another web page whe
 It also includes the  web link of coursera and courses avaliable in required school 
 
 
-after clicking on the 
+After clicking on the related courses of your interest then the link is redirected to the coursera website where they offer the similar course
+
+ 
+On clicking on the register for course, it redirects to the other web page for registrating for course.
+
+
+On click on register a popup will be showing "successful registration".
