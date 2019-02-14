@@ -73,14 +73,30 @@ user have three options to choose and proceed for the enrollment.
 * Career Options
 
 
+![](https://github.com/Sushmasri99/Web-Mobile/blob/master/Lab%20Assignment-1/Documentation/1.PNG?raw=true)
+
+![](https://github.com/Sushmasri99/Web-Mobile/blob/master/Lab%20Assignment-1/Documentation/2.select%20none.PNG?raw=true)
+
+![](https://github.com/Sushmasri99/Web-Mobile/blob/master/Lab%20Assignment-1/Documentation/3.select%20options.PNG?raw=true)
+
+
 After the successful registration, we are redirected to the another web page where there displays the number of avaliable courses and prerequisites to be added to the course
 It also includes the  web link of coursera and courses avaliable in required school 
 
 
+![](https://github.com/Sushmasri99/Web-Mobile/blob/master/Lab%20Assignment-1/Documentation/4.op-1.PNG?raw=true)
+
+
 After clicking on the related courses of your interest then the link is redirected to the coursera website where they offer the similar course
+
+![](https://github.com/Sushmasri99/Web-Mobile/blob/master/Lab%20Assignment-1/Documentation/6.op-masters.PNG?raw=true)
 
  
 On clicking on the register for course, it redirects to the other web page for registrating for course.
 
+![](https://github.com/Sushmasri99/Web-Mobile/blob/master/Lab%20Assignment-1/Documentation/7.op-registration.PNG?raw=true)
+
 
 On click on register a popup will be showing "successful registration".
+
+![](https://github.com/Sushmasri99/Web-Mobile/blob/master/Lab%20Assignment-1/Documentation/8.op-reg-2.PNG?raw=true)
