@@ -1,4 +1,4 @@
-### **MOOC web application**
+### **MOOC Web Application**
 * **Name**: Sushmasri Surapaneni
 * **Class id** :
 * **Name** : Pranitha Saroj Karumanchi
@@ -32,3 +32,32 @@ First web page is for registering the course this has 3 categories of selection
   The following is the code snippet for html code for course page after enrolling to the courses.
 * Course Registration page 
 
+
+The following is the code snippet for java script for registration page.
+* Java script makes the html pages responsive, its a server side scripting language.
+* Here, we have created a function coursesAvaliable to enlist the courses that we want to carry out.
+* After calling the function the code run and gives us the appropriate output
+
+
+This code snippet is for javascript for registring the courses 
+* Here, we have created a function name register.
+* on clicking on the register, you will be registered as new user.
+
+
+The following code snippet is for cascading style sheets 
+* This adds nice presentation for html web pages.
+* You can add different headers and different style sheets to the web pages.
+
+### **Output**
+Here is the web page which a new user can enroll for new courses avaliable.
+user have three options to choose and proceed for the enrollment.
+* Level of education
+* Semester
+* Career Options
+
+
+After the successful registration, we are redirected to the another web page where there displays the number of avaliable courses and prerequisites to be added to the course
+It also includes the  web link of coursera and courses avaliable in required school 
+
+
+after clicking on the 
