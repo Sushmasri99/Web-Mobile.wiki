@@ -1,4 +1,4 @@
-**Name **: Sushmasri Surapaneni
+**Name**: Sushmasri Surapaneni
 **Class id** : 27
 
 In this icp we were asked to do a angular project which gives the names of nearby resturants using four square api.
