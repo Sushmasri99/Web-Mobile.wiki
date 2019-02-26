@@ -1,4 +1,5 @@
 **Name**: Sushmasri Surapaneni
+
 **Class id** : 27
 
 In this icp we were asked to do a angular project which gives the names of nearby resturants using four square api.
@@ -6,6 +7,15 @@ The Foursquare API provides location based experiences with diverse information 
 
 
 ## **Code snippets**
+
+![](https://github.com/pranithakarumanchi99/web-mobile/blob/master/icp-5/Documentation/task1_1.png)
+
+![](https://github.com/pranithakarumanchi99/web-mobile/blob/master/icp-5/Documentation/task1_2.png)
+
+
+![](https://github.com/pranithakarumanchi99/web-mobile/blob/master/icp-5/Documentation/task2_1.png)
+
+![](https://github.com/pranithakarumanchi99/web-mobile/blob/master/icp-5/Documentation/task2_2.png)
 
 
 
