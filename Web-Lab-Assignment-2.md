@@ -38,6 +38,21 @@ The user can select the modes of the game such as easy, medium, hard. And can ch
 
 ![](https://github.com/Sushmasri99/Web-Mobile/blob/master/Lab%20Assignment-2/documentation/6.JPG)
 
+![](https://github.com/Sushmasri99/Web-Mobile/blob/master/Lab%20Assignment-2/documentation/7.JPG)
+
+![](https://github.com/Sushmasri99/Web-Mobile/blob/master/Lab%20Assignment-2/documentation/8.JPG)
+
+![](https://github.com/Sushmasri99/Web-Mobile/blob/master/Lab%20Assignment-2/documentation/9.JPG)
+
+![](https://github.com/Sushmasri99/Web-Mobile/blob/master/Lab%20Assignment-2/documentation/10.JPG)
+
+
+## **Google Knowledge Graph Search API**
+
+The second task we were asked to do an application which will display the description about the notable entities(e.g. people,places, and things) that match certain criteria.
+
+For this we have written an html and css code to style the web page
+
 
 
 
