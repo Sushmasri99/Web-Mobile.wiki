@@ -51,7 +51,28 @@ The user can select the modes of the game such as easy, medium, hard. And can ch
 
 The second task we were asked to do an application which will display the description about the notable entities(e.g. people,places, and things) that match certain criteria.
 
-For this we have written an html and css code to style the web page
+## **Code Snippets**
+
+For this we have written an html and css code to style the web page, Given the title of the web page and a text box where you can enter the text that you want to search for. The webpage is divivded into various divisions using <div> tag.
+
+![](https://github.com/Sushmasri99/Web-Mobile/blob/master/Lab%20Assignment-2/documentation/11.JPG)
+
+![](https://github.com/Sushmasri99/Web-Mobile/blob/master/Lab%20Assignment-2/documentation/12.JPG)
+
+
+The following is the java script code used for the developing the search. Here, I have used the google knowledge graph search api. API has the predefined functions in it and has the access to many of the protocols.
+
+![](https://github.com/Sushmasri99/Web-Mobile/blob/master/Lab%20Assignment-2/documentation/13.JPG)
+
+## **Output**
+
+The following is the output for the search, Here you have the search box. The user give a specific keyword, It gives the name , description and image related to the given specific keyword.
+
+![](https://github.com/Sushmasri99/Web-Mobile/blob/master/Lab%20Assignment-2/documentation/14.JPG) 
+
+
+![](https://github.com/Sushmasri99/Web-Mobile/blob/master/Lab%20Assignment-2/documentation/15.JPG)
+
 
 
 
