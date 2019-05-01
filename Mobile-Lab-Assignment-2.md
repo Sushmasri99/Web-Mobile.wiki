@@ -24,5 +24,6 @@ application.
 
 ### **Description**
 
-Here we have created a android application, a user can login to the app by signin. If the user already registered in the app. If a user is accessing the app for the first time then he can register in the app. After registering, he can sign in as soon as he login to the map a home page is displayed with two hardware application services like maps and camera activity. For this we have used Camera API to access the camera and Goggle Maps API in order to use the Google maps.
-If a picture is clicked from the camera activity 
+Here we have created a android application, a user can login to the app by signin. If the user already registered in the app. If a user is accessing the app for the first time then he can register in the app. After registering, the details are stored in the firebase. For this we have first created a fire base account assigned a new project and coonect that trough android studio. User can sign in as soon as he login to the map a home page is displayed with two hardware application services like maps and camera activity. For this we have used Camera API to access the camera and Goggle Maps API in order to use the Google maps.
+If a picture is clicked from the camera activity it visualizes the picture and gives the details about it. For this we have used the IBM watson for visualization.
+In maps application activity if you could want to know the location can search in the search bar it redirects you to the location you needed too.  
