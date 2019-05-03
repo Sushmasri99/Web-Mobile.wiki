@@ -29,3 +29,36 @@ If a picture is clicked from the camera activity it visualizes the picture and g
 In maps application activity if you could want to know the location can search in the search bar it redirects you to the location you needed too.  
 
 **Code Snippets**
+
+
+**Output**
+
+![](https://github.com/PranoopMutha/WebMobileCC/raw/master/Lab%20Assignments/Lab%204/documentation/home%20page.jpeg?raw=true)
+
+
+![](https://github.com/PranoopMutha/WebMobileCC/raw/master/Lab%20Assignments/Lab%204/documentation/reg%20home%20page.jpeg?raw=true)
+
+
+![](https://github.com/PranoopMutha/WebMobileCC/raw/master/Lab%20Assignments/Lab%204/documentation/reg%20validation%202.jpeg)
+
+
+![](https://github.com/PranoopMutha/WebMobileCC/raw/master/Lab%20Assignments/Lab%204/documentation/main%20page.jpeg?raw=true)
+
+
+![](https://github.com/PranoopMutha/WebMobileCC/raw/master/Lab%20Assignments/Lab%204/documentation/camera%20home%20page.jpeg?raw=true)
+
+
+![](https://github.com/PranoopMutha/WebMobileCC/raw/master/Lab%20Assignments/Lab%204/documentation/api%20result%201.jpeg)
+
+
+![](https://github.com/PranoopMutha/WebMobileCC/raw/master/Lab%20Assignments/Lab%204/documentation/api%20result%202.jpeg)
+
+
+![](https://github.com/PranoopMutha/WebMobileCC/raw/master/Lab%20Assignments/Lab%204/documentation/location%20output.jpeg?raw=true)
+
+
+![](https://github.com/PranoopMutha/WebMobileCC/raw/master/Lab%20Assignments/Lab%204/documentation/location%20output.jpeg?raw=true)
+
+
+
+![](https://github.com/PranoopMutha/WebMobileCC/raw/master/Lab%20Assignments/Lab%204/documentation/main%20page.jpeg?raw=true)
