@@ -30,6 +30,36 @@ In maps application activity if you could want to know the location can search i
 
 **Code Snippets**
 
+**Camera Activity **
+
+Here for the camera activity we have imported some of the libraries, we have created a package. We have created a public class name camera activity which extends appcomponentactivity created a private static string LogActivity. In order to access the camera here in this code we have used the api key. IBM visual recognition is added to the camera activity.
+
+![](https://github.com/Sushmasri99/Web-Mobile/blob/master/Lab%20Assignment-4/documentation/code%201.JPG) 
+
+**Home Activity**
+
+After the successful login to the app a home page is displayed, the following code is the home activity. Public classes are created like logout, camera and maps.
+
+![](https://github.com/Sushmasri99/Web-Mobile/blob/master/Lab%20Assignment-4/documentation/code%202.JPG?raw=true)
+
+
+**Login Activity**
+
+In this particular we have used the firebase authentication to store the data in the database.
+
+![](https://github.com/Sushmasri99/Web-Mobile/blob/master/Lab%20Assignment-4/documentation/code%203.JPG)
+
+
+**Maps Activity**
+
+In order to run the maps we have used here google maps api 
+
+![](https://github.com/Sushmasri99/Web-Mobile/blob/master/Lab%20Assignment-4/documentation/code%204.JPG?raw=true)
+
+
+![](https://github.com/Sushmasri99/Web-Mobile/blob/master/Lab%20Assignment-4/documentation/code%205.JPG)
+
+
 
 **Output**
 
