@@ -30,7 +30,7 @@ In maps application activity if you could want to know the location can search i
 
 **Code Snippets**
 
-**Camera Activity **
+**Camera Activity**
 
 Here for the camera activity we have imported some of the libraries, we have created a package. We have created a public class name camera activity which extends appcomponentactivity created a private static string LogActivity. In order to access the camera here in this code we have used the api key. IBM visual recognition is added to the camera activity.
 
